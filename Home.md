@@ -1,1 +1,7 @@
-Welcome to the PRUEBAS_AUTOMATICAS_MPHS wiki!
+# Integrantes:
+
+### Mario Andrés Trejos Barón
+### Mónica Paola Bayona Latorre
+### Sergio Alexander Mahecha
+### Hada Natalia angel
+
