@@ -17,3 +17,6 @@
 
 ### Sábado 22 de Agosto
 * Se creo el repositorio para el desarrollo y documentación del proyecto.
+
+### Domingo 23 de Agosto
+* Integramos a José Alejandro Barbosa al equipo de Trabajo.
