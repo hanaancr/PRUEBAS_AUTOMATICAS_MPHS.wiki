@@ -1,5 +1,7 @@
 # Sprint 1
-## Semana 1 - 17 al 23 de Agosto
+
+## Semana 1: 17 al 23 de Agosto
+
 ### Domingo 16 de Agosto
 * Se conformó el equipo con los siguientes integrantes:
   * Hada Natalia Ángel
