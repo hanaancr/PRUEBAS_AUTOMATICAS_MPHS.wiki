@@ -20,3 +20,6 @@
 
 ### Domingo 23 de Agosto
 * Integramos a José Alejandro Barbosa al equipo de Trabajo.
+
+### Lunes 24 de Agosto
+* Se realizó reunión del equipo para organizar el plan de trabajo de la semana 3 del Sprint 1.
