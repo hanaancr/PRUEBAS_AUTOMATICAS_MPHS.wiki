@@ -1,4 +1,4 @@
-# Bienvenidos al Grupo 5!
+# Bienvenidos al Grupo 5
 # Integrantes:
 
 ### Mario Andrés Trejos Barón - 201811469
