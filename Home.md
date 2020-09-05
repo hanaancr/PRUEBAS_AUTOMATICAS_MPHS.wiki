@@ -5,5 +5,5 @@
 ### Mónica Paola Bayona Latorre - 201629599
 ### Sergio Alexánder Mahecha - 200615513
 ### Hada Natalia Ángel - 201822428
-### José Alejandro Barbosa - 201717575
+### Josealejandro Barbosa Jacome - 201717575
 
