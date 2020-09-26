@@ -8,12 +8,6 @@ A continuación encontrará la documentación y enlaces para la estrategia de pr
 # Presupuesto
 ![Presupuesto](https://github.com/hanaancr/PRUEBAS_AUTOMATICAS_MPHS/blob/master/Presupuesto.png)
 
-# Aplicaciones
-* [K9](https://github.com/hanaancr/PRUEBAS_AUTOMATICAS_MPHS/wiki/1.-Aplicaci%C3%B3n-m%C3%B3vil-k-9)
-* [Habits](https://github.com/hanaancr/PRUEBAS_AUTOMATICAS_MPHS/wiki/2.-Aplicaci%C3%B3n-m%C3%B3vil-Habits)
-* [Ghost](https://github.com/hanaancr/PRUEBAS_AUTOMATICAS_MPHS/wiki/3.-Aplicaci%C3%B3n-WEB-Ghost)
-* [Habitica](https://github.com/hanaancr/PRUEBAS_AUTOMATICAS_MPHS/wiki/4.-Aplicaci%C3%B3n-WEB-Habitica)
-
 # Tipos de pruebas a realizar
 * Pruebas manuales
 * Pruebas exploratorias
