@@ -5,6 +5,9 @@ A continuación encontrará la documentación y enlaces para la estrategia de pr
 * Definir una estrategia de pruebas que determine la infraestructura, tiempos, personas y presupuesto para las aplicaciones seleccionadas.
 * Determinar los recursos disponibles para el desarrollo de la herramienta RAUT.
 
+# Estrategias
+   * [Estrategia Habits](https://github.com/hanaancr/PRUEBAS_AUTOMATICAS_MPHS/wiki/Sprint-1---Estrategia-Pruebas---Habits)
+
 # Presupuesto
 ![Presupuesto](https://github.com/hanaancr/PRUEBAS_AUTOMATICAS_MPHS/blob/master/Presupuesto.png)
 
