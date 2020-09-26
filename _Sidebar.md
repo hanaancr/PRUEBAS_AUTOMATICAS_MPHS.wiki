@@ -7,6 +7,6 @@
    * [Habitica](https://github.com/hanaancr/PRUEBAS_AUTOMATICAS_MPHS/wiki/4.-Aplicaci%C3%B3n-WEB-Habitica)
 ### 3. [Arquitectura de la solución](https://github.com/hanaancr/PRUEBAS_AUTOMATICAS_MPHS/wiki/6.-Arquitectura)
 ### 4. [Estrategia de pruebas](https://github.com/hanaancr/PRUEBAS_AUTOMATICAS_MPHS/wiki/5.-Estrategia-de-pruebas)
-   * Sprint 1
-   * Sprint 2
+   * [Sprint 1](https://github.com/hanaancr/PRUEBAS_AUTOMATICAS_MPHS/wiki/Sprint-1---Estrategia-Pruebas)
+   * [Sprint 2](https://github.com/hanaancr/PRUEBAS_AUTOMATICAS_MPHS/wiki/Sprint-2---Estrategia-Pruebas)
 ### 5. [Bitácora](https://github.com/hanaancr/PRUEBAS_AUTOMATICAS_MPHS/wiki/7.-Bit%C3%A1cora)
