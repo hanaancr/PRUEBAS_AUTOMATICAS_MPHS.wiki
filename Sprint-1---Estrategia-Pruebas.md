@@ -6,7 +6,10 @@ A continuación encontrará la documentación y enlaces para la estrategia de pr
 * Determinar los recursos disponibles para el desarrollo de la herramienta RAUT.
 
 # Estrategias
+   * [Estrategia K-9 Mail](https://github.com/hanaancr/PRUEBAS_AUTOMATICAS_MPHS/wiki/Sprint-1---Estrategia-Pruebas---K9)
    * [Estrategia Habits](https://github.com/hanaancr/PRUEBAS_AUTOMATICAS_MPHS/wiki/Sprint-1---Estrategia-Pruebas---Habits)
+   * [Estrategia Ghost](https://github.com/hanaancr/PRUEBAS_AUTOMATICAS_MPHS/wiki/Sprint-1---Estrategia-Pruebas---Ghost)
+   * [Estrategia Habitica](https://github.com/hanaancr/PRUEBAS_AUTOMATICAS_MPHS/wiki/Sprint-1---Estrategia-Pruebas---Habitica)
 
 # Presupuesto
 ![Presupuesto](https://github.com/hanaancr/PRUEBAS_AUTOMATICAS_MPHS/blob/master/Presupuesto.png)
