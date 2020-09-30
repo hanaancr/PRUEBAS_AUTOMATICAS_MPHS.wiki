@@ -1,5 +1,5 @@
-#Recursos
-   *Se disponen de 4H semanales hombre y 4H maquina. La maquina es un cuad-core a 2.7 GHz, 16 GB de RAM y 1 Tera de espacio libre.
+# Recursos
+   * Se disponen de 4H semanales hombre y 4H maquina. La maquina es un cuad-core a 2.7 GHz, 16 GB de RAM y 1 Tera de espacio libre.
 
 # Objetivos del proceso de pruebas
    * Conocer la aplicación de una manera mas completa realizando pruebas E2E.
