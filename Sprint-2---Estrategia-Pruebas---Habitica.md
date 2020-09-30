@@ -6,7 +6,13 @@
    * Ejecutar pruebas Ramdon.
 
 # Funcionalidades a probar
-   * Pruebas aleatorias
+   *Registro
+*LogIn
+*Crear una tarea de cada tipo:Habito, tarea pendiente, tarea diaria y recompensa.
+*Buscar una tarea
+*Completar una tarea
+*Editar perfil
+*Editar avatar
 
 # Tipos y niveles de pruebas.
    * Se desean ejecutar pruebas a nivel de sistema y aceptación nuestra idea es probar completos de inicio a fin y una prueba de estrés mediante un monkey.
